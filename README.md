@@ -69,6 +69,7 @@ Simply submit a [pull request](https://github.com/AI-Sheva/awesome-product-manag
 * [Alexa](https://www.alexa.com/)
 * [Google AdWords](https://adwords.google.com/home/)
 * [Google Trends](https://trends.google.com/trends/)
+* [IdeaHunter](https://ideahunter.today/) - AI research for startup ideas, market evidence, and MVP scope
 * [SEMrush](https://www.semrush.com/)
 * [SimilarWeb](https://www.similarweb.com/)
 * [Statista](https://www.statista.com/)
